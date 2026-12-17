@@ -1,0 +1,8 @@
+streamlit>=1.35
+open-image-models==0.6.0
+fast-plate-ocr==1.1.0
+onnxruntime
+easyocr>=1.7.1
+opencv-python-headless>=4.8,<5
+numpy>=1.26
+Pillow>=10.0
