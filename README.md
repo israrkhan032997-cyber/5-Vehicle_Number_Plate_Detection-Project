@@ -6,7 +6,8 @@ It helps parking areas, toll booths and security gates record vehicles without t
 ## Live Demo
 https://vehiclenumberplatedetection-project-8pdvuhsg6t2ge3eubamh5v.streamlit.app/
 
-
+## Screenshot
+![Vehicle Number Plate Recognition System](screenshots/app.png)
 
 ## Features
 1. Detects one or more number plates in a photo.
